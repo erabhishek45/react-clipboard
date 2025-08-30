@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+
+*{
+  font-family: Saira, sans-serif;
+}
+
+@theme{
+  --color-primary:#26BBA4;
+  --color-secondary:#6173FF;
+  --color-dark: #4C545D;
+  --color-light: #9EABB2;
+  --color-accent:#FF9F66;
+}
